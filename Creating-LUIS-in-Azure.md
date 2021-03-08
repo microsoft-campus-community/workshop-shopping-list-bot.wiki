@@ -18,4 +18,4 @@
 ***
 
 
-# NEXT: [Train LUIS](wiki/Train-LUIS)
+# NEXT: [Train LUIS](Train-LUIS)
