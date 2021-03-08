@@ -1,5 +1,5 @@
 # Training the LUIS application
-## Prerequisite: This page assumes that you have a LUIS (Language Understanding) resource up and running in Azure. If you do not have one yet follow [the steps to create one](wiki/Creating-LUIS-in-Azure) first.
+## Prerequisite: This page assumes that you have a LUIS (Language Understanding) resource up and running in Azure. If you do not have one yet follow [the steps to create one](Creating-LUIS-in-Azure) first.
 ### Now we are going to train our LUIS model so that we can use it to predict what action (add/remove/mark/unmark item to/from/in shopping list, get all items in shopping list and remove all items from shopping list) the user wants the bot to perform (intents). We are also going to train the LUIS model so that it can extract entities from a message. Entities are domain specific. For us we will define entities like the name of an item and the unit (i.e. 1 kg, 2 pounds) for an item. This will enable our bot to know what the chat participant wants (intents) and what the input (entities) for the specific action on the shopping list is.
 
 1. Go to [Luis.ai](https://www.luis.ai/) in your browser.
