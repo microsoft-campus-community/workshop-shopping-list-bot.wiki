@@ -55,3 +55,37 @@ LUIS provides prebuilt intents and entities that can be used if they fit your do
 
 ## LUIS application from scratch
 This is the third way for creating our LUIS application. We will create all our intents and entities by hand.
+
+1. Create a new LUIS application by clicking the '+ New app' button. [[/images/LUISaiNewAppButton.jpg|Screenshot of luis.ai 'Conversation App' page with red circle around '+ New app' button.]]
+2. Create new app
+    * In the 'Create new app' prompt enter a new name for you LUIS application, for example 'Shopping List'. 
+    * For culture we are going to use 'English'. The culture tells LUIS what language it can expect for the messages we will send to it. You could use a different culture. However, this will be more work for you later because you will need to remember to translate some of the other parts, we are going to do. 
+    * Add a small description to your app.
+    * Lastly, select the prediction resource we created earlier from the dropdown.
+    * When everything is filled out click 'Done'. 
+[[/images/LUISaiCreateNewApp.jpg|Screenshot of luis.ai prompt to create a new LUIS application]]
+3. After the LUIS application is created it will open automatically. You can click through the getting started documentation or close it.
+
+First, we will define the entities we want LUIS to recognize.
+1. Navigate to the 'Entities' Page by clicking on it in the left nvigation list. [[/images/LUISaiShoppingListEntitiesHighlighted.jpg|Screenshot of luis.ai empty Intents page with red arrow pointing to Entities in navigation bar]]
+2. Create an entity we call 'ItemName' which represents the part of a text that should be added to the shopping list.
+    1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreate.jpg|Screenshot of luis.ai empty Entities page with red circle around '+ Create' button]]
+    2. In the 'Create an entity' prompt give the new entity the name 'ItemName' and leave type as Machine Learned. Machine Learned means that LUIS should learn what we mean by ItemName from examples using machine learning algorithms. Click 'Create' button and the new entity should show up if you go to the 'Entities' page again. [[/images/LUISaiCreateEntityItemName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'ItemName' and type 'machine learned']]
+3. Our bot should be able to recognize the quantity of an item for the shopping list. For this LUIS needs to be able to recognize numbers. LUIS provides prebuilt entities for numbers. We also want the bot to know which item in the shopping list the user might reference by position (1st, second, ...). For this we can use the prebuilt ordinal entity. 
+    1. On the 'Entities' page click 'Add prebuilt entity'. [[/images/LUISaiAddPreBuiltEntityButtonHighlighted.jpg|Screenshtot of luis.ai Entities page with red circle around 'Add prebuilt entity' button]]
+    2. In the 'Add prebuilt entities' prompt scroll down until you find 'number' and 'ordinal'. Make sure both are selected. Click 'Done' to add them to your LUIS application. [[/images/LUISaiAddPreBuiltEntityPrompt.jpg|Screenshot of luis.ai prompt to add prebuilt entities with prebuilt entity number and ordinal selected]]
+4. When a chat participant adds an item to the shopping list, they should be able to specify a unit (i.e. kg, pounds, ...) for the item. Hence, we need one more entity so LUIS can recognize these units.
+    1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreateExistingEntities.jpg|Screenshot of luis.ai Entities page with red circle around '+ Create' button]]
+    2. In the 'Create an entity' type in name 'UnitName' and as type select 'List'. List means that this entity will be a fixed set we will have to define next. Before we do that click 'Create'. [[/images/LUISaiCreateEntityUnitName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'UnitName' and type 'list']]
+5. After the UnitName entity is created it should automatically open. Here we define the list of units we want to allow and for each unit optional synonyms. LUIS will take care recognizing our units even if they are differently capitalized then we define. Here are the units we think make sense.
+| Normalized values       | Synonyms     |
+| :------------- | :----------: |
+|  gram | grams, g   |
+| kilogram   | kilograms, kg |
+|  milligram | milligram s, mg   |
+| ounce| ounces |
+|  pound| pounds   |
+| gallon| gallons|
+|  liter| liters, l   |
+| milliliter| milliliter, ml |
+This is how our unit list looks like after typing in all the values. [[/images/LUISaiUnitNameList.jpg|Screenshot of luis.ai UnitName entity page with units added to the list of units we use in the bot.]]
