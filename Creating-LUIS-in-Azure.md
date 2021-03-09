@@ -13,3 +13,9 @@
      5. Click 'Review + create'
 6. Once Azure is done validating the information you provided click 'Create'
 7. Wait until you get a notification in the Azure Portal saying that your resource is deployed. You can then continue with the next steps.
+
+
+***
+
+
+# NEXT: [Train LUIS](Train-LUIS)
