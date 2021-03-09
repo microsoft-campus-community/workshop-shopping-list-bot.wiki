@@ -50,3 +50,8 @@ LUIS provides prebuilt intents and entities that can be used if they fit your do
 [[/images/LUISaiPrebuiltIntentsEntitiesHighlighted.jpg|Screenshot of luis.ai Intents page with red arrow pointing to 'Entities' in left side navigation list]]
 6. We see that three prebuilt entities have been added with the prebuilt intents we added. If your entities list is empty refreshing the website should help. We are going to rename 'ToDo.TaskContent' to 'ItemName' and 'ToDo.TaskContent.Any' to 'ItemName.Any'. We do so with the same steps as for renaming the intents. After renaming your Entities page should look like the following. [[/images/LUISaiPrebuiltEntitiesRename.jpg|Screenshot of luis.ai Entities page with 'ItemName', 'ItemName.Any' and 'ordinal' entities.]]
 7. Now we have a great starting point of intents and entities, which we can extend by adding our own intents and entities specific to our shopping list bot functionality. For this you will need to follow the remaining steps starting at number [TODO] of the third way of creating the LUIS application by hand.
+
+***
+
+## LUIS application from scratch
+This is the third way for creating our LUIS application. We will create all our intents and entities by hand.
