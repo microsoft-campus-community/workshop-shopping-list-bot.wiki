@@ -78,6 +78,7 @@ First, we will define the entities we want LUIS to recognize.
     1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreateExistingEntities.jpg|Screenshot of luis.ai Entities page with red circle around '+ Create' button]]
     2. In the 'Create an entity' type in name 'UnitName' and as type select 'List'. List means that this entity will be a fixed set we will have to define next. Before we do that click 'Create'. [[/images/LUISaiCreateEntityUnitName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'UnitName' and type 'list']]
 5. After the UnitName entity is created it should automatically open. Here we define the list of units we want to allow and for each unit optional synonyms. LUIS will take care recognizing our units even if they are differently capitalized then we define. Here are the units we think make sense.
+
 | Normalized values       | Synonyms     |
 | :------------- | :----------: |
 |  gram | grams, g   |
@@ -88,4 +89,5 @@ First, we will define the entities we want LUIS to recognize.
 | gallon| gallons|
 |  liter| liters, l   |
 | milliliter| milliliter, ml |
+
 This is how our unit list looks like after typing in all the values. [[/images/LUISaiUnitNameList.jpg|Screenshot of luis.ai UnitName entity page with units added to the list of units we use in the bot.]]
