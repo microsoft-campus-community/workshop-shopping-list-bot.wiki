@@ -66,7 +66,7 @@ This is the third way for creating our LUIS application. We will create all our 
 [[/images/LUISaiCreateNewApp.jpg|Screenshot of luis.ai prompt to create a new LUIS application]]
 3. After the LUIS application is created it will open automatically. You can click through the getting started documentation or close it.
 
-First, we will define the entities we want LUIS to recognize.
+### First, we will define the entities we want LUIS to recognize.
 1. Navigate to the 'Entities' Page by clicking on it in the left nvigation list. [[/images/LUISaiShoppingListEntitiesHighlighted.jpg|Screenshot of luis.ai empty Intents page with red arrow pointing to Entities in navigation bar]]
 2. Create an entity we call 'ItemName' which represents the part of a text that should be added to the shopping list.
     1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreate.jpg|Screenshot of luis.ai empty Entities page with red circle around '+ Create' button]]
@@ -91,3 +91,48 @@ First, we will define the entities we want LUIS to recognize.
 | milliliter| milliliter, ml |
 
 This is how our unit list looks like after typing in all the values. [[/images/LUISaiUnitNameList.jpg|Screenshot of luis.ai UnitName entity page with units added to the list of units we use in the bot.]]
+
+### Now we are ready to define the intents we want LUIS to recognize
+1. Navigate to the 'Intents' page. There should be a 'None' intent. It tells LUIS example sentences that are not something we want LUIS to recognize. We are going to create new intents for the positive cases where we want LUIS to recognize commands. [[/images/LUISaiIntentsPageEmpty.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent as only intent in list.]]
+2. 
+### Creating AddItem Intent
+We want LUIS to recognize if a text is a command to add a new item to a list and extract all the information about the new item from the text.
+1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiIntentsEmptyCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent as only intent in list and red circle around '+ Create' button]]
+2. As the name type in 'AddItem' and click 'Done' [[/images/LUISaiCreateNewIntentAddItem.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'AddItem' and red circle around 'Done' button]]
+3. Once created the page for the 'AddItem' intent will open and we can train LUIS by typing in sentences we want it to associate with adding an item.
+4. In the textbox below 'Example User Input' type in a sentence like 'add two kilograms of flour', and hit enter. [[/images/LUISaiIntentAddItemExampleSentence.jpg|Screenshot of luis.ai 'AddItem' intent page with 'add two kilograms of flour' typed in as an example user input.]]
+5. Once it is submitted, we can see it in the list of example sentences. We also see that LUIS can already recognize some entities like 'two' as a number and 'kilograms' as UnitName, because they are underlined. However, LUIS does not yet know about the ItemName which in this case should be flour. We click on 'flour' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'flour' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'flour' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We can on 'ItemName' because this is the entity we want 'flour' to be part of. [[/images/LUISaiIntentAddItemFlourItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with 'flour' in example sentence marked and flyout presenting all the entities we can select.]]
+6. Now 'flour' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentAddItemExampleSentenceFlourAsItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with word 'flour' in example sentence marked as entity of type 'ItemName']]
+
+| Example sentence       | ItemName    | number | UnitName |
+| :------------- | :----------: | :----------: | :----------: |
+|create task to get green beans from the grocery store| green beans  | | |
+|please add two cans of chopped tomatoes|chopped tomatoes|two||
+|put ice cream on the grocery list| ice cream| | |
+|put caramel cheese popcorn on my grocery shopping list| caramel cheese popcorn | | |
+|remind me to buy milk| milk | | |
+|remind me to get 2 pounds of apples| apples | 2 | pounds |
+|please add heavy cream to the list| heavy cream | | |
+|to grocery list add 12 eggs| eggs | 12 | |
+|remind me to get a liter cooking oil|cooking oil | | liter |
+
+### Creating GetAll Intent
+We want LUIS to recognize if a text is a command to get all items in the list.
+1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiTwoIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent and 'AddItem' intent and red circle around '+ Create' button]]
+2. As the name type in 'GetAll' and click 'Done' [[/images/LUISaiCreateNewIntentGetAll.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'GetAll' and red circle around 'Done' button]]
+3. Once created the page for the 'GetAll' intent will open and we can train LUIS by typing in sentences we want it to associate with adding an item.
+4. In the textbox below 'Example User Input' type in a sentence like 'what do i have to buy on the shopping list' and hit enter. [[/images/LUISaiIntentGetAllExampleSentence.jpg|Screenshot of luis.ai 'GetAll' intent page with 'what do i have to buy on the shopping list' typed in as an example user input.]]
+5. Once it is submitted, we can see it in the list of example sentences. For this intent we do not need to mark any entities because we do not need to extract any input. We just want to know which kind of sentences mean that we should show all items in the list.
+6. We should train LUIS with more examples so it can get better. Below is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would like to ask a shopping list to tell you all its items. Please share with us which sentences you produce by creating an issue in this repository.
+
+| Example sentence       |
+| :------------- | 
+|get all items|
+|show me my shopping list|
+|get everything on my shopping list|
+|what do i need to buy in the shopping list|
+|what is on my shopping list|
+|would you bring up my shopping list|
+|please show me my shopping list items|
+|can you show my shopping list|
+|all shopping list|
