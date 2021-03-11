@@ -1,22 +1,16 @@
 
 ## Prerequisite: This page assumes that you have a LUIS (Language Understanding) resource up and running in Azure. If you do not have one yet follow [the steps to create one](Creating-LUIS-in-Azure) first.
 
-# Creating the LUIS application
+# Wiring LUIS up to our Azure Language Understanding Resource
 ### Now we are going to create our LUIS application so that we can use it to predict what action (add/remove/mark/unmark item to/from/in shopping list, get all items in shopping list and remove all items from shopping list) the user wants the bot to perform (intents). We are also going to train the LUIS model so that it can extract entities from a message. Entities are domain specific. For us we will define entities like the name of an item and the unit (i.e. 1 kg, 2 pounds) for an item. This will enable our bot to know what the chat participant wants (intents) and what the input (entities) for the specific action on the shopping list is.
 
 1. Go to [Luis.ai](https://www.luis.ai/) in your browser.
 2. Click on 'Login / Sign up' and login with the Microsoft Account you used to create the Language Understanding resource in Azure. [[/images/LUISaiLandingPage.jpg|Screenshot of luis.ai landing page. Red circles around 'Login / Sign up' and 'Sign in' buttons]]
 3. You are greeted with a prompt. Select your Azure subscription you used to create the language understanding resource previously. Under the 'Authoring resource' dropdown you should select the '<NAME_OF_YOUR_LUIS_APPLICATION>-Authoring' resource you created previously. Click on 'Done'. [[/images/LUISaiChooseAuthoringResource.jpg|Screenshot of luis.ai prompt to select Azure Subscription and LUIS authoring resource]]
-4. If you want to create the LUIS application yourself continue with the next step. Instead, you can also take the easy route. 
-
-5. The following steps are for when you want to create the LUIS application from scratch and did not import it from JSON. Create a new LUIS application by clicking the '+ New app' button. [[/images/LUISaiNewAppButton.jpg|Screenshot of luis.ai 'Conversation App' page with red circle around '+ New app' button.]]
-6. In the 'Create new app' prompt enter a new name for you LUIS application, for example 'Shopping List'. For culture we are going to use 'English'. The culture tells LUIS what language it can expect for the messages we will send to it. You could use a different culture. However, this will be more work for you later because you will need to remember to translate some of the other parts, we are going to do. Add a small description to your app. Lastly, select the prediction resource we created earlier from the dropdown. When everything is filled out click 'Done'. [[/images/LUISaiCreateNewApp.jpg|Screenshot of luis.ai prompt to create a new LUIS application]]
-7. After the LUIS application is created it will open automatically. You can click through the getting started documentation or close it.
-8. We are going to start creating all the entities we are going to need for the bot. To do so click on 'Entities' in the left side navigation. [[/images/LUISaiShoppingListEntitiesHighlighted.jpg|Screenshot of luis.ai with red arrow pointing to 'Entities' in left side navigation]]
-9. Now you have three options to proceed creating all the intents and entities for LUIS. Pick one path.
-      1. [FIRST PATH](#first-path-import-our-LUIS-application) is the easiest path because you can simply import the completed LUIS application and move on. 
-       2. [SECOND PATH](#second-path-prebuilt-intents) will start by using prebuilt intents and entities included in LUIS. With the prebuilt intents and entities as a starting point we then only need to add a couple more by hand. 
-       3. [THIRD PATH](#third-path-LUIS-application-from-scratch) will create all intents and entities by hand. 
+4. Now you have three options to proceed creating all the intents and entities for LUIS. Pick one path.
+      1. [FIRST PATH](#first-path-import-our-LUIS-application) is the easiest path because you can simply import the completed LUIS application and move on.
+      2. [SECOND PATH](#second-path-prebuilt-intents) will start by using prebuilt intents and entities included in LUIS. With the prebuilt intents and entities as a starting point we then only need to add a couple more by hand.
+      3. [THIRD PATH](#third-path-LUIS-application-from-scratch) will create all intents and entities by hand. 
 
 # [FIRST PATH] import our LUIS application
 This is the quickest way to create the LUIS application to use with the shopping list bot. If you are short on time this way is for you. Import the complete LUIS application and be done with the LUIS application.
@@ -238,3 +232,8 @@ We want LUIS to recognize if a text is a command to mark an item in the list as 
 |shopping list unmark romaine lettuce| romaine lettuce| | 
 |rice uncheck| rice|  | 
 |untick cucumber on my list|cucumber | |
+
+***
+
+
+# NEXT: [Train LUIS](Train-LUIS)
