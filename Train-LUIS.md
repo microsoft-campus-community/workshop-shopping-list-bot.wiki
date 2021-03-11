@@ -157,3 +157,24 @@ We want LUIS to recognize if a text is a command to mark an item in the list as 
 |mark salad on the groceries list| salad | | 
 |completed buying red onions| red onions|  | 
 |mark pancake mix on my to-do list|pancake mix | |
+
+### Creating RemoveItem Intent
+We want LUIS to recognize if a text is a command to remove an item from the shopping list. We also need to train LUIS to find out which item should be removed.
+1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiFourIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None', 'AddItem', 'GetAll' and 'MarkItem' intents and red circle around '+ Create' button]]
+2. As the name type in 'RemoveItem' and click 'Done' [[/images/LUISaiCreateIntentRemoveItem.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'RemoveItem' and red circle around 'Done' button]]
+3. Once created the page for the 'RemoveItem' intent will open and we can train LUIS by typing in sentences we want it to associate with marking an item as completed.
+4. In the textbox below 'Example User Input' type in a sentence like 'shopping list delete pineapple' and hit enter. [[/images/LUISaiIntentRemoveItemExampleSentence.jpg|Screenshot of luis.ai 'RemoveItem' intent page with 'shopping list delete pineapple' typed in as an example user input.]]
+5. We also want LUIS to extract which item should be removed. We click on 'pineapple' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'pineapple' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'pineapple' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'pineapple' to be part of. [[/images/LUISaiIntentRemoveItemPineappleItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with 'pineapple' in example sentence marked and flyout presenting all the entities we can select.]]
+6. Now 'pineapple' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentRemoveItemExampleSentencePineappleAsItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with word 'pineapple' in example sentence marked as entity of type 'ItemName']]
+
+| Example sentence       | ItemName    | ordinal|
+| :------------- | :----------: | :----------: |
+|take coffee off my groceries list| coffee| | 
+|remove peanuts|peanuts||
+|todo list delete trail mix|trail mix | | 
+|remove tomato sauce from grocery list| tomato sauce| | 
+|delete mushrooms| mushrooms| | 
+|delete the first item in my shopping list| |first|
+|remove the 7th shopping list item| | 7th| 
+|remove third| | third | 
+|erase limes from shopping list|limes| |
