@@ -100,8 +100,8 @@ We want LUIS to recognize if a text is a command to add a new item to a list and
 1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiIntentsEmptyCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent as only intent in list and red circle around '+ Create' button]]
 2. As the name type in 'AddItem' and click 'Done' [[/images/LUISaiCreateNewIntentAddItem.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'AddItem' and red circle around 'Done' button]]
 3. Once created the page for the 'AddItem' intent will open and we can train LUIS by typing in sentences we want it to associate with adding an item.
-4. In the textbox below 'Example User Input' type in a sentence like 'add two kilograms of flour', and hit enter. [[/images/LUISaiIntentAddItemExampleSentence.jpg|Screenshot of luis.ai 'AddItem' intent page with 'add two kilograms of flour' typed in as an example user input.]]
-5. Once it is submitted, we can see it in the list of example sentences. We also see that LUIS can already recognize some entities like 'two' as a number and 'kilograms' as UnitName, because they are underlined. However, LUIS does not yet know about the ItemName which in this case should be flour. We click on 'flour' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'flour' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'flour' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We can on 'ItemName' because this is the entity we want 'flour' to be part of. [[/images/LUISaiIntentAddItemFlourItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with 'flour' in example sentence marked and flyout presenting all the entities we can select.]]
+4. In the textbox below 'Example User Input' type in a sentence like 'add two kilograms of flour' and hit enter. [[/images/LUISaiIntentAddItemExampleSentence.jpg|Screenshot of luis.ai 'AddItem' intent page with 'add two kilograms of flour' typed in as an example user input.]]
+5. Once it is submitted, we can see it in the list of example sentences. We also see that LUIS can already recognize some entities like 'two' as a number and 'kilograms' as UnitName, because they are underlined. However, LUIS does not yet know about the ItemName which in this case should be flour. We click on 'flour' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'flour' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'flour' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'flour' to be part of. [[/images/LUISaiIntentAddItemFlourItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with 'flour' in example sentence marked and flyout presenting all the entities we can select.]]
 6. Now 'flour' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentAddItemExampleSentenceFlourAsItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with word 'flour' in example sentence marked as entity of type 'ItemName']]
 
 | Example sentence       | ItemName    | number | UnitName |
@@ -136,3 +136,24 @@ We want LUIS to recognize if a text is a command to get all items in the list.
 |please show me my shopping list items|
 |can you show my shopping list|
 |all shopping list|
+
+### Creating MarkItem Intent
+We want LUIS to recognize if a text is a command to mark an item in the list as completed and extract information about which item should be marked.
+1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiThreeIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None', 'AddItem' and 'GetAll' intents and red circle around '+ Create' button]]
+2. As the name type in 'MarkItem' and click 'Done' [[/images/LUISaiCreateNewIntentMarkItem.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'MarkItem' and red circle around 'Done' button]]
+3. Once created the page for the 'MarkItem' intent will open and we can train LUIS by typing in sentences we want it to associate with marking an item as completed.
+4. In the textbox below 'Example User Input' type in a sentence like 'mark bananas as completed' and hit enter. [[/images/LUISaiIntentMarkItemExampleSentence.jpg|Screenshot of luis.ai 'MarkItem' intent page with 'mark bananas as completed' typed in as an example user input.]]
+5. We also want LUIS to extract which item should be marked as completed. We click on 'bananas' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'bananas' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'bananas' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'bananas' to be part of. [[/images/LUISaiIntentMarkItemBananasItemName.jpg|Screenshot of luis.ai 'MarkItem' intent page with 'bananas' in example sentence marked and flyout presenting all the entities we can select.]]
+6. Now 'bananas' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentMarkItemExampleSentenceBananasAsItemName.jpg|Screenshot of luis.ai 'MarkItem' intent page with word 'bananas' in example sentence marked as entity of type 'ItemName']]
+
+| Example sentence       | ItemName    | ordinal|
+| :------------- | :----------: | :----------: |
+|task completed buy gum| gum  | | 
+|cross apples off my shopping list|apples||
+|the 3rd task finished| | 3rd| 
+|mark the second task as completed| | second| 
+|buying orange juice is done| orange juice| | 
+|mark task buy a bottle of vinegar as finished| vinegar||
+|mark salad on the groceries list| salad | | 
+|completed buying red onions| red onions|  | 
+|mark pancake mix on my to-do list|pancake mix | |
