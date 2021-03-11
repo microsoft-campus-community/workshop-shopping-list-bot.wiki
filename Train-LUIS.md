@@ -162,7 +162,7 @@ We want LUIS to recognize if a text is a command to mark an item in the list as 
 We want LUIS to recognize if a text is a command to remove an item from the shopping list. We also need to train LUIS to find out which item should be removed.
 1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiFourIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None', 'AddItem', 'GetAll' and 'MarkItem' intents and red circle around '+ Create' button]]
 2. As the name type in 'RemoveItem' and click 'Done' [[/images/LUISaiCreateIntentRemoveItem.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'RemoveItem' and red circle around 'Done' button]]
-3. Once created the page for the 'RemoveItem' intent will open and we can train LUIS by typing in sentences we want it to associate with marking an item as completed.
+3. Once created the page for the 'RemoveItem' intent will open and we can train LUIS by typing in sentences we want it to associate with removing an item.
 4. In the textbox below 'Example User Input' type in a sentence like 'shopping list delete pineapple' and hit enter. [[/images/LUISaiIntentRemoveItemExampleSentence.jpg|Screenshot of luis.ai 'RemoveItem' intent page with 'shopping list delete pineapple' typed in as an example user input.]]
 5. We also want LUIS to extract which item should be removed. We click on 'pineapple' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'pineapple' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'pineapple' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'pineapple' to be part of. [[/images/LUISaiIntentRemoveItemPineappleItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with 'pineapple' in example sentence marked and flyout presenting all the entities we can select.]]
 6. Now 'pineapple' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentRemoveItemExampleSentencePineappleAsItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with word 'pineapple' in example sentence marked as entity of type 'ItemName']]
@@ -178,3 +178,24 @@ We want LUIS to recognize if a text is a command to remove an item from the shop
 |remove the 7th shopping list item| | 7th| 
 |remove third| | third | 
 |erase limes from shopping list|limes| |
+
+### Creating RemoveAll Intent
+We want LUIS to recognize if a text is a command to remove all items from the list.
+1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiFiveIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None', 'AddItem', 'GetAll', 'MarkItem' and 'RemoveItem' intents and red circle around '+ Create' button]]
+2. As the name type in 'RemoveAll' and click 'Done' [[/images/LUISaiCreateIntentRemoveAll.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'RemoveAll' and red circle around 'Done' button]]
+3. Once created the page for the 'RemoveAll' intent will open and we can train LUIS by typing in sentences we want it to associate with removing all items from the shopping list.
+4. In the textbox below 'Example User Input' type in a sentence like 'remove all items from my shopping list' and hit enter. [[/images/LUISaiIntentRemoveAllExampleSentence.jpg|Screenshot of luis.ai 'RemoveAll' intent page with 'remove all items from my shopping list' typed in as an example user input.]]
+5. Once it is submitted, we can see it in the list of example sentences. For this intent we do not need to mark any entities because we do not need to extract any input. We just want to know which kind of sentences mean that we should remove all items from the list.
+6. We should train LUIS with more examples so it can get better. Below is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would like to ask a shopping list to tell you all its items. Please share with us which sentences you produce by creating an issue in this repository.
+
+| Example sentence       |
+| :------------- | 
+|remove everything|
+|delete all items from my list|
+|delete all|
+|clear my shopping list|
+|please remove all tasks|
+|shopping list delete everything|
+|remove every item in my todo list|
+|delete my shopping list completely|
+|delete my entire list|
