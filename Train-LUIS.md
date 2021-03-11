@@ -66,18 +66,26 @@ This is the third way for creating our LUIS application. We will create all our 
 [[/images/LUISaiCreateNewApp.jpg|Screenshot of luis.ai prompt to create a new LUIS application]]
 3. After the LUIS application is created it will open automatically. You can click through the getting started documentation or close it.
 
-### First, we will define the entities we want LUIS to recognize.
+## First, we will define the entities we want LUIS to recognize.
 1. Navigate to the 'Entities' Page by clicking on it in the left nvigation list. [[/images/LUISaiShoppingListEntitiesHighlighted.jpg|Screenshot of luis.ai empty Intents page with red arrow pointing to Entities in navigation bar]]
-2. Create an entity we call 'ItemName' which represents the part of a text that should be added to the shopping list.
-    1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreate.jpg|Screenshot of luis.ai empty Entities page with red circle around '+ Create' button]]
-    2. In the 'Create an entity' prompt give the new entity the name 'ItemName' and leave type as Machine Learned. Machine Learned means that LUIS should learn what we mean by ItemName from examples using machine learning algorithms. Click 'Create' button and the new entity should show up if you go to the 'Entities' page again. [[/images/LUISaiCreateEntityItemName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'ItemName' and type 'machine learned']]
-3. Our bot should be able to recognize the quantity of an item for the shopping list. For this LUIS needs to be able to recognize numbers. LUIS provides prebuilt entities for numbers. We also want the bot to know which item in the shopping list the user might reference by position (1st, second, ...). For this we can use the prebuilt ordinal entity. 
-    1. On the 'Entities' page click 'Add prebuilt entity'. [[/images/LUISaiAddPreBuiltEntityButtonHighlighted.jpg|Screenshtot of luis.ai Entities page with red circle around 'Add prebuilt entity' button]]
-    2. In the 'Add prebuilt entities' prompt scroll down until you find 'number' and 'ordinal'. Make sure both are selected. Click 'Done' to add them to your LUIS application. [[/images/LUISaiAddPreBuiltEntityPrompt.jpg|Screenshot of luis.ai prompt to add prebuilt entities with prebuilt entity number and ordinal selected]]
-4. When a chat participant adds an item to the shopping list, they should be able to specify a unit (i.e. kg, pounds, ...) for the item. Hence, we need one more entity so LUIS can recognize these units.
-    1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreateExistingEntities.jpg|Screenshot of luis.ai Entities page with red circle around '+ Create' button]]
-    2. In the 'Create an entity' type in name 'UnitName' and as type select 'List'. List means that this entity will be a fixed set we will have to define next. Before we do that click 'Create'. [[/images/LUISaiCreateEntityUnitName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'UnitName' and type 'list']]
-5. After the UnitName entity is created it should automatically open. Here we define the list of units we want to allow and for each unit optional synonyms. LUIS will take care recognizing our units even if they are differently capitalized then we define. Here are the units we think make sense.
+
+## Create ItemName entity
+Create an entity we call 'ItemName' which represents the part of a text that should be added to the shopping list.
+1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreate.jpg|Screenshot of luis.ai empty Entities page with red circle around '+ Create' button]]
+2. In the 'Create an entity' prompt give the new entity the name 'ItemName' and leave type as Machine Learned. Machine Learned means that LUIS should learn what we mean by ItemName from examples using machine learning algorithms. Click 'Create' button and the new entity should show up if you go to the 'Entities' page again. [[/images/LUISaiCreateEntityItemName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'ItemName' and type 'machine learned']]
+
+## Add prebuilt ordinal adn number entity
+Our bot should be able to recognize the quantity of an item for the shopping list. For this LUIS needs to be able to recognize numbers. LUIS provides prebuilt entities for numbers.
+We also want the bot to know which item in the shopping list the user might reference by position (1st, second, ...). For this we can use the prebuilt ordinal entity. 
+1. On the 'Entities' page click 'Add prebuilt entity'. [[/images/LUISaiAddPreBuiltEntityButtonHighlighted.jpg|Screenshtot of luis.ai Entities page with red circle around 'Add prebuilt entity' button]]
+2. In the 'Add prebuilt entities' prompt scroll down until you find 'number' and 'ordinal'. Make sure both are selected. Click 'Done' to add them to your LUIS application. [[/images/LUISaiAddPreBuiltEntityPrompt.jpg|Screenshot of luis.ai prompt to add prebuilt entities with prebuilt entity number and ordinal selected]]
+
+
+## Create UnitName entity
+When a chat participant adds an item to the shopping list, they should be able to specify a unit (i.e. kg, pounds, ...) for the item. Hence, we need one more entity so LUIS can recognize these units.
+1. On the 'Entities' page click '+ Create'. [[/images/LUISaiEntitiesCreateExistingEntities.jpg|Screenshot of luis.ai Entities page with red circle around '+ Create' button]]
+2. In the 'Create an entity' prompt type in name 'UnitName' and as type select 'List'. List means that this entity will be a fixed set we will have to define next. Before we do that click 'Create'. [[/images/LUISaiCreateEntityUnitName.jpg|Screenshot of luis.ai prompt to create a new LUIS entity with name 'UnitName' and type 'list']]
+3. After the UnitName entity is created it should automatically open. Here we define the list of units we want to allow and for each unit optional synonyms. LUIS will take care recognizing our units even if they are differently capitalized then we define. Here are the units we think make sense.
 
 | Normalized values       | Synonyms     |
 | :------------- | :----------: |
@@ -92,9 +100,9 @@ This is the third way for creating our LUIS application. We will create all our 
 
 This is how our unit list looks like after typing in all the values. [[/images/LUISaiUnitNameList.jpg|Screenshot of luis.ai UnitName entity page with units added to the list of units we use in the bot.]]
 
-### Now we are ready to define the intents we want LUIS to recognize
+## Now we are ready to define the intents we want LUIS to recognize
 1. Navigate to the 'Intents' page. There should be a 'None' intent. It tells LUIS example sentences that are not something we want LUIS to recognize. We are going to create new intents for the positive cases where we want LUIS to recognize commands. [[/images/LUISaiIntentsPageEmpty.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent as only intent in list.]]
-2. 
+
 ### Creating AddItem Intent
 We want LUIS to recognize if a text is a command to add a new item to a list and extract all the information about the new item from the text.
 1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiIntentsEmptyCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent as only intent in list and red circle around '+ Create' button]]
