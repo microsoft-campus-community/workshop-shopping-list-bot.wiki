@@ -18,4 +18,4 @@
 ***
 
 
-# NEXT: [Train LUIS](Train-LUIS)
+# NEXT: [Create LUIS applciation](Create-LUIS-Application)
