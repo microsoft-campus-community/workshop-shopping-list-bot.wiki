@@ -199,3 +199,25 @@ We want LUIS to recognize if a text is a command to remove all items from the li
 |remove every item in my todo list|
 |delete my shopping list completely|
 |delete my entire list|
+
+
+### Creating UnmarkItem Intent
+We want LUIS to recognize if a text is a command to mark an item in the list as NOT completed and extract information about which item should be unmarked.
+1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiSixIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None', 'AddItem', 'GetAll', 'MarkItem', 'RemoveItem' and 'RemoveAll' intents and red circle around '+ Create' button]]
+2. As the name type in 'UnmarkItem' and click 'Done' [[/images/LUISaiCreateNewIntentUnmarkItem.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'UnmarkItem' and red circle around 'Done' button]]
+3. Once created the page for the 'UnmarkItem' intent will open and we can train LUIS by typing in sentences we want it to associate with unmarking an item.
+4. In the textbox below 'Example User Input' type in a sentence like 'mark spinach as not completed' and hit enter. [[/images/LUISaiIntentUnmarkItemExampleSentence.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with 'mark spinach as not completed' typed in as an example user input.]]
+5. We also want LUIS to extract which item should be marked as NOT completed. We click on 'spinach' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example sentence we only want it to extract 'spinach' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'spinach' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'spinach' to be part of. [[/images/LUISaiIntentUnmarkItemSpinachItemName.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with 'spinach' in example sentence marked and flyout presenting all the entities we can select.]]
+6. Now 'spinach' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would mark something on a list as not completed. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentUnmarkItemExampleSentenceSpinachAsItemName.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with word 'spinach' in example sentence marked as entity of type 'ItemName']]
+
+| Example sentence       | ItemName    | ordinal|
+| :------------- | :----------: | :----------: |
+|set fifth task as not finished| |fifth | 
+|task not completed buy red cabbage|red cabbage||
+|the 2nd task is not done| | 2nd| 
+|uncheck cheese in my shopping list| cheese| | 
+|unmark kidney beans| kidney beans| | 
+|please set red lentils in my shopping list as not done| red lentils||
+|shopping list unmark romaine lettuce| romaine lettuce| | 
+|rice uncheck| rice|  | 
+|untick cucumber on my list|cucumber | |
