@@ -18,4 +18,4 @@
 ***
 
 
-# NEXT: [Create LUIS applciation](Create-LUIS-Application)
+# NEXT: [Build LUIS applciation](Build-LUIS-Application)
