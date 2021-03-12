@@ -18,4 +18,4 @@ For using LUIS with the bot later you should note down 'Primary Key' and 'Locati
 You will also need the App ID of your LUIS application. You can find it under 'Settings'.
 [[/images/LUISaiApplicationSettings.jpg|Screenshot of luis.ai 'Application Settings' page with red line under 'App ID']]
 
-Of course you can also come back later and get the information when you wire up your bot.
+You can also come back later and get the information when you wire up your bot.
