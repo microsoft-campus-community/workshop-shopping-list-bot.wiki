@@ -13,4 +13,4 @@ Good! Now LUIS is trained on recognizing our intents and entities. Even if we gi
 If you do not believe that LUIS will recognize sentences it has never heard about convince yourself. Otherwise you can directly move on to publishing LUIS, so it can be used.
 # CONVINCE YOURSELF: [Test LUIS](Test-LUIS)
 
-# NEXT: [Test LUIS](Publish-LUIS)
+# NEXT: [Publish LUIS](Publish-LUIS)
