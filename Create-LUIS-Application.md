@@ -17,7 +17,11 @@ This is the quickest way to create the LUIS application to use with the shopping
 1. To do so select 'Import as JSON' from the dropdown menu right to '+ New app'. [[/images/LUISaiImportJSON.jpg|Screenshot of luis.ai application list. Red arrow pointing at 'Import as JSON' in dropdown next to '+ New app']]
 2. When the 'Import new app' prompt is open upload the exported [LUIS JSON from our repository] (../blob/master/luis-shopping-list-app/Shopping-List.json). Give it a name, for example 'Shopping List'.
 [[/images/LUISaiImportNewApp.jpg|Screenshot of luis.ai prompt to import LUIS app from JSON]]
-3. Now you are ready to move on to the next part of the workshop. You can find the link to it on the bottom of the page.
+3. Now you are ready to move on to the next part of the workshop. 
+
+
+# NEXT: [Train LUIS](Train-LUIS)
+
 
 ***
 
@@ -33,7 +37,7 @@ This is the second of three ways to create the LUIS application to use with the 
 [[/images/LUISaiCreateNewApp.jpg|Screenshot of luis.ai prompt to create a new LUIS application]]
 3. After the LUIS application is created it will open automatically. You can click through the getting started documentation or close it.
 
-LUIS provides prebuilt intents and entities that can be used if they fit your domain. Lucky us, it has some prebuilt intents for TODO domain which are like what we want LUIS to recognize for our shopping list bot. So, we will use them.
+LUIS provides prebuilt intents and entities that can be used if they fit your domain. Lucky us, it has some prebuilt intents for ToDo domain which are like what we want LUIS to recognize for our shopping list bot. So, we will use them.
 
 1. Click on the '+ Add prebuilt domain intent' button, which will show you all the available prebuilt intents.
 [[/images/LUISaiPrebuiltIntents.jpg|Screenshot of luis.ai Intents page with red circle around '+ Add prebuilt domain intent' button]]
@@ -52,8 +56,13 @@ LUIS provides prebuilt intents and entities that can be used if they fit your do
 7. Now we have a great starting point of intents and entities, which we can extend by adding our own intents and entities specific to our shopping list bot functionality. For this you will need to follow some steps of the third path.
      * [Number entity](second--third-path-add-prebuilt-ordinal-and-number-entity) while the prebuilt ordinal entity is already there, we still need to add the prebuilt number entity.
      * [Create UnitName entity](second--third-path-create-unitname-entity) so LUIS can recognize common units when it comes to food.
-     * [Create RemoveAll intent](second--third-path-Creating-RemoveAll-Intent) which is not included in the prebuilt TODO domain. We still want to support with our bot.
-     * [Create UnmarkItem intent](second--third-path-Creating-UnmarkItem-Intent) The prebuilt TODO domain gives us a mark item intent which we already added. We would also like to provide the reverse functionality unmarking an item. So, we need to create one last intent before we can move on to the next part of this workshop.
+     * [Create RemoveAll intent](second--third-path-Creating-RemoveAll-Intent) which is not included in the prebuilt ToDo domain. We still want to support with our bot.
+     * [Create UnmarkItem intent](second--third-path-Creating-UnmarkItem-Intent) The prebuilt ToDo domain gives us a mark item intent which we already added. We would also like to provide the reverse functionality unmarking an item. So, we need to create one last intent before we can move on to the next part of this workshop.
+8. If you have all 4 bullet points listed above from the third path completed, you can move on to the next part of the workshop.
+
+# NEXT: [Train LUIS](Train-LUIS)
+
+
 ***
 
 ## [THIRD PATH] LUIS application from scratch
@@ -69,8 +78,8 @@ This is the third way for creating our LUIS application. We will create all our 
 [[/images/LUISaiCreateNewApp.jpg|Screenshot of luis.ai prompt to create a new LUIS application]]
 3. After the LUIS application is created it will open automatically. You can click through the getting started documentation or close it.
 
-## [THIRD PATH] First, we will define the entities we want LUIS to recognize.
-1. Navigate to the 'Entities' Page by clicking on it in the left nvigation list. [[/images/LUISaiShoppingListEntitiesHighlighted.jpg|Screenshot of luis.ai empty Intents page with red arrow pointing to Entities in navigation bar]]
+## [THIRD PATH] First, we will define the entities we want LUIS to recognize.e
+1. Navigate to the 'Entities' Page by clicking on it in the left navigation list. [[/images/LUISaiShoppingListEntitiesHighlighted.jpg|Screenshot of luis.ai empty Intents page with red arrow pointing to Entities in navigation bar]]
 
 ## [THIRD PATH] Create ItemName entity
 Create an entity we call 'ItemName' which represents the part of a text that should be added to the shopping list.
@@ -113,7 +122,7 @@ We want LUIS to recognize if a text is a command to add a new item to a list and
 3. Once created the page for the 'AddItem' intent will open and we can train LUIS by typing in sentences we want it to associate with adding an item.
 4. In the textbox below 'Example User Input' type in a sentence like 'add two kilograms of flour' and hit enter. [[/images/LUISaiIntentAddItemExampleSentence.jpg|Screenshot of luis.ai 'AddItem' intent page with 'add two kilograms of flour' typed in as an example user input.]]
 5. Once it is submitted, we can see it in the list of example sentences. We also see that LUIS can already recognize some entities like 'two' as a number and 'kilograms' as UnitName, because they are underlined. However, LUIS does not yet know about the ItemName which in this case should be flour. We click on 'flour' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'flour' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'flour' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'flour' to be part of. [[/images/LUISaiIntentAddItemFlourItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with 'flour' in example sentence marked and flyout presenting all the entities we can select.]]
-6. Now 'flour' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentAddItemExampleSentenceFlourAsItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with word 'flour' in example sentence marked as entity of type 'ItemName']]
+6. Now 'flour' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and enter sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentAddItemExampleSentenceFlourAsItemName.jpg|Screenshot of luis.ai 'AddItem' intent page with word 'flour' in example sentence marked as entity of type 'ItemName']]
 
 | Example sentence       | ItemName    | number | UnitName |
 | :------------- | :----------: | :----------: | :----------: |
@@ -131,10 +140,10 @@ We want LUIS to recognize if a text is a command to add a new item to a list and
 We want LUIS to recognize if a text is a command to get all items in the list.
 1. Click '+ Create' on the LUIS 'Intents' page to create a new intent. [[/images/LUISaiTwoIntentsCreate.jpg|Screenshot of luis.ai 'Intents' page with default 'None' intent and 'AddItem' intent and red circle around '+ Create' button]]
 2. As the name type in 'GetAll' and click 'Done' [[/images/LUISaiCreateNewIntentGetAll.jpg|Screenshot of luis.ai 'Create new Intent' prompt with text field name contains 'GetAll' and red circle around 'Done' button]]
-3. Once created the page for the 'GetAll' intent will open and we can train LUIS by typing in sentences we want it to associate with adding an item.
+3. Once created the page for the 'GetAll' intent will open and we can train LUIS by typing in sentences we want it to associate with getting all items from the shopping list.
 4. In the textbox below 'Example User Input' type in a sentence like 'what do i have to buy on the shopping list' and hit enter. [[/images/LUISaiIntentGetAllExampleSentence.jpg|Screenshot of luis.ai 'GetAll' intent page with 'what do i have to buy on the shopping list' typed in as an example user input.]]
 5. Once it is submitted, we can see it in the list of example sentences. For this intent we do not need to mark any entities because we do not need to extract any input. We just want to know which kind of sentences mean that we should show all items in the list.
-6. We should train LUIS with more examples so it can get better. Below is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would like to ask a shopping list to tell you all its items. Please share with us which sentences you produce by creating an issue in this repository.
+6. We should train LUIS with more examples so it can get better. Below is a list of examples for you to get started. Of course, you can get creative and enter sentences how you would like to ask a shopping list to tell you all its items. Please share with us which sentences you produce by creating an issue in this repository.
 
 | Example sentence       |
 | :------------- | 
@@ -155,7 +164,7 @@ We want LUIS to recognize if a text is a command to mark an item in the list as 
 3. Once created the page for the 'MarkItem' intent will open and we can train LUIS by typing in sentences we want it to associate with marking an item as completed.
 4. In the textbox below 'Example User Input' type in a sentence like 'mark bananas as completed' and hit enter. [[/images/LUISaiIntentMarkItemExampleSentence.jpg|Screenshot of luis.ai 'MarkItem' intent page with 'mark bananas as completed' typed in as an example user input.]]
 5. We also want LUIS to extract which item should be marked as completed. We click on 'bananas' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'bananas' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'bananas' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'bananas' to be part of. [[/images/LUISaiIntentMarkItemBananasItemName.jpg|Screenshot of luis.ai 'MarkItem' intent page with 'bananas' in example sentence marked and flyout presenting all the entities we can select.]]
-6. Now 'bananas' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentMarkItemExampleSentenceBananasAsItemName.jpg|Screenshot of luis.ai 'MarkItem' intent page with word 'bananas' in example sentence marked as entity of type 'ItemName']]
+6. Now 'bananas' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and enter sentences how you would mark an item in a shopping list as completed. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentMarkItemExampleSentenceBananasAsItemName.jpg|Screenshot of luis.ai 'MarkItem' intent page with word 'bananas' in example sentence marked as entity of type 'ItemName']]
 
 | Example sentence       | ItemName    | ordinal|
 | :------------- | :----------: | :----------: |
@@ -176,7 +185,7 @@ We want LUIS to recognize if a text is a command to remove an item from the shop
 3. Once created the page for the 'RemoveItem' intent will open and we can train LUIS by typing in sentences we want it to associate with removing an item.
 4. In the textbox below 'Example User Input' type in a sentence like 'shopping list delete pineapple' and hit enter. [[/images/LUISaiIntentRemoveItemExampleSentence.jpg|Screenshot of luis.ai 'RemoveItem' intent page with 'shopping list delete pineapple' typed in as an example user input.]]
 5. We also want LUIS to extract which item should be removed. We click on 'pineapple' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example, sentence we only want it to extract 'pineapple' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'pineapple' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'pineapple' to be part of. [[/images/LUISaiIntentRemoveItemPineappleItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with 'pineapple' in example sentence marked and flyout presenting all the entities we can select.]]
-6. Now 'pineapple' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would add something to a list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentRemoveItemExampleSentencePineappleAsItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with word 'pineapple' in example sentence marked as entity of type 'ItemName']]
+6. Now 'pineapple' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and enter sentences how you remove an item from a shopping list. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentRemoveItemExampleSentencePineappleAsItemName.jpg|Screenshot of luis.ai 'RemoveItem' intent page with word 'pineapple' in example sentence marked as entity of type 'ItemName']]
 
 | Example sentence       | ItemName    | ordinal|
 | :------------- | :----------: | :----------: |
@@ -197,7 +206,7 @@ We want LUIS to recognize if a text is a command to remove all items from the li
 3. Once created the page for the 'RemoveAll' intent will open and we can train LUIS by typing in sentences we want it to associate with removing all items from the shopping list.
 4. In the textbox below 'Example User Input' type in a sentence like 'remove all items from my shopping list' and hit enter. [[/images/LUISaiIntentRemoveAllExampleSentence.jpg|Screenshot of luis.ai 'RemoveAll' intent page with 'remove all items from my shopping list' typed in as an example user input.]]
 5. Once it is submitted, we can see it in the list of example sentences. For this intent we do not need to mark any entities because we do not need to extract any input. We just want to know which kind of sentences mean that we should remove all items from the list.
-6. We should train LUIS with more examples so it can get better. Below is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would like to ask a shopping list to tell you all its items. Please share with us which sentences you produce by creating an issue in this repository.
+6. We should train LUIS with more examples so it can get better. Below is a list of examples for you to get started. Of course, you can get creative and enter sentences how you would like to ask a shopping list to remove all its items. Please share with us which sentences you produce by creating an issue in this repository.
 
 | Example sentence       |
 | :------------- | 
@@ -219,7 +228,7 @@ We want LUIS to recognize if a text is a command to mark an item in the list as 
 3. Once created the page for the 'UnmarkItem' intent will open and we can train LUIS by typing in sentences we want it to associate with unmarking an item.
 4. In the textbox below 'Example User Input' type in a sentence like 'mark spinach as not completed' and hit enter. [[/images/LUISaiIntentUnmarkItemExampleSentence.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with 'mark spinach as not completed' typed in as an example user input.]]
 5. We also want LUIS to extract which item should be marked as NOT completed. We click on 'spinach' in the example sentence so that it gets selected. By dragging the brackets, we could extend the selection. For this example sentence we only want it to extract 'spinach' as the ItemName, so the selection should be good. The flyout that is presented below the selected 'spinach' word shows all the custom entities we can mark this word as for LUIS to learn that words like it belong to this entity class. We click on 'ItemName' because this is the entity we want 'spinach' to be part of. [[/images/LUISaiIntentUnmarkItemSpinachItemName.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with 'spinach' in example sentence marked and flyout presenting all the entities we can select.]]
-6. Now 'spinach' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and entere sentences how you would mark something on a list as not completed. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentUnmarkItemExampleSentenceSpinachAsItemName.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with word 'spinach' in example sentence marked as entity of type 'ItemName']]
+6. Now 'spinach' is marked as 'ItemName' entity. We should train LUIS with more examples so it can get better. Below the image is a list of examples for you to get started. Of course, you can get creative and enter sentences how you would mark something on a list as not completed. Please share with us which sentences you produce by creating an issue in this repository. [[/images/LUISaiIntentUnmarkItemExampleSentenceSpinachAsItemName.jpg|Screenshot of luis.ai 'UnmarkItem' intent page with word 'spinach' in example sentence marked as entity of type 'ItemName']]
 
 | Example sentence       | ItemName    | ordinal|
 | :------------- | :----------: | :----------: |
@@ -232,8 +241,5 @@ We want LUIS to recognize if a text is a command to mark an item in the list as 
 |shopping list unmark romaine lettuce| romaine lettuce| | 
 |rice uncheck| rice|  | 
 |untick cucumber on my list|cucumber | |
-
-***
-
 
 # NEXT: [Train LUIS](Train-LUIS)
