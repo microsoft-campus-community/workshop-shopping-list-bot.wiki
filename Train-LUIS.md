@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have a LUIS Application created. If you do not have one yet follow [the steps to build a LUIS application](Create-LUIS-Application) first.
+## Prerequisite: This page assumes that you have a LUIS Application created. If you do not have one yet follow [the steps to build a LUIS application](Build-LUIS-Application) first.
 
 You have defined Intents and Entities by giving LUIS example sentences of them. Now it is time to make LUIS learn from them. By training LUIS it will be able to classify intents and entities of sentences we have not provided to it directly. 
 
