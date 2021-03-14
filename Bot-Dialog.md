@@ -6,7 +6,7 @@ Since the chatbot is a participant in your messaging chat, you are interacting w
 
 [[/images/Bot/BotDialog.png \| height=350px|Picture explaining dialog and dialog steps with interaction of adding item to shopping list.]]
 
-Internally, the bot manages a stack of dialogs. At the beginning, the stack contains a main dialog. When receiving a message, the main dialog continues with the dialog at the top of the stack or starts a new dialog if there is none to continue. The new dialog to start depends on the message received, for example, chat participant wants to add a new item. 
+Internally, the bot maintains a stack of dialogs. At the beginning, the stack contains a main dialog. When receiving a message, the main dialog continues with the dialog at the top of the stack or starts a new dialog if there is none to continue. The new dialog to start depends on the message received, for example, chat participant wants to add a new item. 
 
 To learn how dialogs are implemented, you are going to look at `addItemDialog.ts`.
 
