@@ -48,5 +48,5 @@ GitHub needs to communicate with your Azure when running the pipeline. You need 
 12. Click `Add secret`.
 
 The next time you push changes to you bot project on the main branch of your forked repository to GitHub it will trigger the GitHub Action and deploy the changes to your bot running in the cloud. 
-
+You can try it out now by doing any change in the `shopping-list-bot` folder of your forked repository.
 
