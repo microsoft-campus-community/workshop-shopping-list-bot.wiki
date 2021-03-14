@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have a resource group for this workshop in Azure. If you do not have it open [TODO insert link to very beginning](Bot-Basics) first. It also assumes that you have forked this repository and have the bot working locally. If you do not have a working bot go back to [Test Bot locally](test-bot-locally). You will also need the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli) on your development machine.
+## Prerequisite: This page assumes that you have a resource group for this workshop in Azure. If you do not have it open [TODO insert link to very beginning](Bot-Basics) first. You will also need the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli) on your development machine.
 
 On this page you are going to deploy a working bot to Azure so you can connect it to different messaging channels later.
 There are [different options](https://docs.microsoft.com/en-us/azure/bot-service/bot-builder-tutorial-deploy-basic-bot?view=azure-bot-service-4.0&tabs=javascript) when deploying a bot. This workshop uses an existing resource group for all the Azure parts used in this workshop. Instead of deploying the files of the bot by hand you are going to use GitHub Actions. In the real world you never want to have to deploy software by hand. So, a continuous delivery pipeline is much more realistic and much easier.
@@ -22,3 +22,8 @@ You could create these resources by hand. However, every bot created with the Ye
   * Replace `<deployment-name` with a name for this deployment, for example `workshop-shopping-list-bot-deployment`.
 
 Now that you have all the resources for the bot up and running in Azure, you are going to use the continuous delivery pipeline in GitHub Actions to deploy the bot whenever its code changes.
+
+***
+
+
+# NEXT: [Continuous Delivery of Bot](Continuous-Delivery-of-Bot)
