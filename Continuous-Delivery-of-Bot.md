@@ -33,20 +33,20 @@ Below the environment variables different steps are defined to run when this act
 # Set GitHub Secrets for Azure
 GitHub needs to communicate with your Azure when running the pipeline. You need to configure this connection using GitHub secret you get from Azure.
 
-1. Go to the [Azure portal](https://portal.azure.com/) and navigate to your `App Service` in the resource group you created for this workshop. [[/images/bot/BotAzureAppServiceDeploy.jpg|Screenshot of Azure Portal with App Service resource for the bot open.]]
+1. Go to the [Azure portal](https://portal.azure.com/) and navigate to your `App Service` in the resource group you created for this workshop. [[/images/Bot/BotAzureAppServiceDeploy.jpg|Screenshot of Azure Portal with App Service resource for the bot open.]]
 2. With the App Service resource open you should click on the `Deployment Center` under `Deployment` in the left navigation list.
-3. In the deployment center, click on the `Manage publish profile` button in the top row. [[/images/bot/BotAzureAppServiceDeploymentCenter.jpg|Screenshot of Azure Portal with App Service Deployment Center for bot open.]]
+3. In the deployment center, click on the `Manage publish profile` button in the top row. [[/images/Bot/BotAzureAppServiceDeploymentCenter.jpg|Screenshot of Azure Portal with App Service Deployment Center for bot open.]]
 4. In the 'Manage Publish Profile' panel click on the `Download publish profile` button. This will download a `profile.yml` file. [[/images/bot/BotAzureAppServiceDeploymentCenterManagePublishProfile.jpg|Screenshot of Azure Portal with App Service Deployment Center Manage Publish Profile open and red circle around 'Download publish profile' button.]]
 5. When the `profile.yml` file is downloaded you need to open it in an editor and copy its entire content.
 6. In your browser navigate to your fork of this repository on GitHub.
 7. Click on the `Settings` tab.
 8. In the list of settings click on `Secrets`.
 9. On the secrets page click on the `New repository secret` button.
-[[/images/bot/BotGitHubSecrets.jpg|Screenshot of GitHub.com showing how to navigate to secrets page in settings. Red circle around 'New repository secret' button.]]
+[[/images/Bot/BotGitHubSecrets.jpg|Screenshot of GitHub.com showing how to navigate to secrets page in settings. Red circle around 'New repository secret' button.]]
 10. In the `Value` textbox paste the entire content of the `publish.yml` file you downloaded from Azure.
 11. In the `Name` field for the secret paste `AzureAppService_PublishProfile_bcee5b88aa5b4ee2aa4c3c4a525cbcfe` which is how the GitHub Action references the secret.
 12. Click `Add secret`.
 
 The next time you push changes to you bot project on the main branch of your forked repository to GitHub it will trigger the GitHub Action and deploy the changes to your bot running in the cloud. 
-
+You can try it out now by doing any change in the `shopping-list-bot` folder of your forked repository.
 
