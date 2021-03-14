@@ -1,6 +1,6 @@
 The shopping list bot uses an adaptive card when asked to show all items in the list. Through the adaptive card chat participants can directly check and uncheck which items in the list should be completed. Here is how the adaptive card might look like.
 
-[[/images/AdaptiveCards/AdaptiveCardShoppingListRendered.png \| height=350px|Picture of shopping list adaptive card rendered as bot web chat message. The list contains completed 'noodles' item and not completed items '2 apples' and '1 kg flour'.]]
+[[/images/AdaptiveCards/AdaptiveCardShoppingListRendered.jpg \| height=350px|Picture of shopping list adaptive card rendered as bot web chat message. The list contains completed 'noodles' item and not completed items '2 apples' and '1 kg flour'.]]
 
 Here is the JSON payload that defines the structure for the adaptive card above. To learn how it comes together you should read the [Adaptive Cards page for this workshop](Adaptive-Cards) first.
 
