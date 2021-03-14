@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you cloned the repository and have the `dialogs` folder open in your IDE. If you do not have it open [take a look at the basics](Bot-Basics) first.
+## Prerequisite: This page assumes that you forked the repository and have the `dialogs` folder open in your IDE. If you do not have it open [take a look at the basics](Bot-Basics) first.
 
 # General Introduction into Dialogs
 
