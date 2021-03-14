@@ -46,7 +46,7 @@ The only case where the shopping list bot sends the adaptive card is the `GetAll
 
 1. Turn the JSON into an adaptive card JavaScript library object `const shoppingListAdaptiveCardTemplate = new Template(ShoppingListCard);`.
 2. Add the data for this adaptive card instance. For the title of this adaptive card the bot uses `Shopping List`. The list of items itself is constructed from the `items` input array. Note that we need to transform the elements in the `items` array a bit, because adaptive cards expect the `marked` property for the checkbox toggle as `string` and not `boolean` as it is stored in the shopping list item.
-  ```
+   ```
    const currentShoppingListPayload = shoppingListAdaptiveCardTemplate.expand({
                         $root: {
                             title: "Shopping List",
@@ -58,7 +58,7 @@ The only case where the shopping list bot sends the adaptive card is the `GetAll
                             }})
                         }
                     });
-   ```
+    ```
 3. Constructing the adaptive card in the previous step is not specific to the Bot Framework. In this step the adaptive card is parsed by functionality the bot framework provides to turn the adaptive card into a message attachment for the bot framework.
     ```
      const shoppingListAdaptiveCard = new AdaptiveCard();
@@ -71,3 +71,11 @@ In the case where are channel does not support adaptive cards all the items in t
 
 
 # Handle Adaptive Cards Action
+
+Adaptive cards do not just display information. An adaptive card can be interacted with and send result back to the author of the adaptive card through an action. There are several types of actions that can be handled differently by the bot.
+The adaptive card to show a shopping list in the bot uses an action of type `Submit` to allow chat participants to change whether are item is marked as completed. The bot will receive an activity that is not a message when a chat participant triggers the `Submit` action by clicking the `Save` button in the adaptive card.
+The shopping list bot will handle a `Submit` activity through custom middleware. In the Bot Framework middleware classes are placed before the bot's logic. Every activity in and out from the bot flows through the middleware chain.
+The middleware to handle a response from a shopping list adaptive card is defined in the `shopping-list-bot/src/middleware/ShoppingListAdaptiveCardResponseMiddleware.ts` file. For every activity between the chat and the bot the `onTurn` function is called. If the activities `value` attribute exists and has the form of the response from the adaptive card than we assume that we should update the items according to the `marked` values in the value object. The response from the shopping list adaptive card is an object with a property for each item in the list. The name of each property is the id of the item and the value is the string `"true"` or "`false"`.
+Each item's `marked` value is update by making a call to the shopping list API.
+After executing the logic in the `onTurn` function it is important to call `await next();` to execute the next middleware or if all middleware has run the bot's activity handlers.
+Below the `await next();` call more middleware logic can be written. It is executed after the bot has executed its logic and before the response activity from the bot is returned to the chat. This is not needed for the middleware to handle the shopping list adaptive card action.
