@@ -2,7 +2,7 @@
 
 This page explains how the Azure Functions access the Cosmos DB. This would work with any Mongo DB.
 Open the `functions/services/cosmosDBService.ts` file in you IDE.
-Each time a Function needs to access the database it will create an object of `CosmosDBService` class has an interface to the database. Each shopping list is uniquely identified by an id, named `shoppingListID. Because every request to a Function will only require work on one shopping list, the Function passes the `shoppingListID` to the constructor of `CosmosDBService`.
+Each time a Function needs to access the database it will create an object of `CosmosDBService` class has an interface to the database. Each shopping list is uniquely identified by an id, named `shoppingListID`. Because every request to a Function will only require work on one shopping list, the Function passes the `shoppingListID` to the constructor of `CosmosDBService`.
 
 # Creating MongoClient
 In the constructor of `CosmosDBService` a `MongoClient` object is created. The `MongoClient` is part of the [NPM mongodb package](https://www.npmjs.com/package/mongodb). It is passed the URL to the database. This URL is configured through an environment variable with the name `SHOPPING_LIST_COSMOSDB`. The `MongoClient` object can then be used for an operation on the shopping list identified by `shoppingListID`.
