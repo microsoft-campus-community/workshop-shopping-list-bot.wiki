@@ -15,7 +15,7 @@ This is how the Azure Function project for the shopping list API was created. Th
 * The root directory of the `functions` folder contains a lot of configuration for NodeJS. If you have built NodeJS projects before this will be familiar with you. If you do not these configuration files are not so important to get started. Only the `host.json` and `local.settings.json` will become more important later. You will learn more about them when they are needed.
 * The `models` folder contains classes for the shopping list domain. The `ItemDb` and `Item` classes represent a single food in the shopping list. The `ItemDb` has no `id` and is used to insert an item in the database. It has no `id` so that the database will automatically generate a new id when inserting. `Item`extends `ItemDb` because it is the same, except it has an `id` so we can use it for any other database operations. The `Unit` class is used for items to store a unit (e.g. 2 pounds) for an item.
 * The `services` folder contains the `CosmosDBService` class that implements all the logic to work on the shopping list database. You will look at it in more detail in the next part.
-* Then there is a folder for each Function (i.e. each endpoint of the shopping list API). They are in the `AddItemFunction, `GetItemsFunction`, `RemoveAllItemsFunction`, `RemoveItemById` and `UpdateItemFunction`. You will look at them in a bit.
+* Then there is a folder for each Function (i.e. each endpoint of the shopping list API). They are in the `GetItemsFunction`, `RemoveAllItemsFunction`, `RemoveItemById` and `UpdateItemFunction`. You will look at them in a bit.
 
 
 ***
