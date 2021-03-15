@@ -1,7 +1,7 @@
 To publish an Azure Function you will need a `Function App` resource in Azure.
 
 1. Open the [Azure portal](https://portal.azure.com/) in your browser.
-2. Navigate to the create page for `Function App`. Here is a direct link to [Create Function App](https://portal.azure.com/#create/Microsoft.FunctionApp)
+2. Navigate to the create page for `Function App`. Here is a direct link to [Create Function App](https://portal.azure.com/#create/Microsoft.FunctionApp).
 3. Specify the Function App Resource. [[/images/Function/AzureFunctionAppCreate.jpg|Screenshot of Function App resource create page in Azure with all the information that are required filled out.]]
      1. Select your Azure Subscription.
      2. Select the resource group you created previously with the name 'shopping-list-bot-workshop-rg'. If you do not have a resource group yet, create a new one. In Azure resource groups are containers to group related resources. So, it is best to create one resource group for all resources used in this workshop. Then you can later manage or delete all resources at once.
