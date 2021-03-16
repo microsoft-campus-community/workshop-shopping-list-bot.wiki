@@ -9,7 +9,16 @@ Open the `functions` folder of the `workshop` branch in Visual Studio Code.
 4. When prompted type `AddItemFunction` into the name text box. [[/images/Function/VSCodeFunctionName.jpg|Screenshot of Visual Studio Code prompt to enter name for the Function to create with 'AddItemFunction' typed into the text box.]]
 5. For 'Authorization Level' select `Anonymous`. This has nothing to do with authorization of individual users, which we do not touch in this workshop. The authorization level of an Azure Functions configures whether a client needs to present a key when calling the Function. [[/images/Function/VSCodeFunctionAuthorizationLevel.jpg|Screenshot of Visual Studio Code Function creation process prompt for 'Authorization Level' and red pointer pointing to 'Anonymous' in list of available authorization levels.]]
 
-Now you have a basic template to write the Function to add an item to a shopping list. In the next part you will write the code for this Function.
+Now you have a basic template to write the Function to add an item to a shopping list.
+
+# Overview what get's generated
+Now that you have a new Azure Function from the HTTP template, let's look what got generated for you.
+1. Open the `functions/AddItemFunction` folder in your IDE.
+2. The first file is `function.json` which contains specific configuration for this single Function. For example, that this Function is a HTTP trigger. Azure Functions can be triggered by many other events, than just a simple HTTP request.
+3. `index.ts` contains the actual code for your Function. By default, it generates a basic 'Hello World' example.
+4. You can delete the `sample.dat` file. It only contains example data the 'Hello World' code can get as input in the HTTP request body.
+
+In the next part you will write the code for this Function.
 
 
 ***
