@@ -36,7 +36,7 @@ GitHub needs to communicate with your Azure when running the pipeline. You need 
 1. Go to the [Azure portal](https://portal.azure.com/) and navigate to your `App Service` in the resource group you created for this workshop. [[/images/Bot/BotAzureAppServiceDeploy.jpg|Screenshot of Azure Portal with App Service resource for the bot open.]]
 2. With the App Service resource open you should click on the `Deployment Center` under `Deployment` in the left navigation list.
 3. In the deployment center, click on the `Manage publish profile` button in the top row. [[/images/Bot/BotAzureAppServiceDeploymentCenter.jpg|Screenshot of Azure Portal with App Service Deployment Center for bot open.]]
-4. In the 'Manage Publish Profile' panel click on the `Download publish profile` button. This will download a `profile.yml` file. [[/images/bot/BotAzureAppServiceDeploymentCenterManagePublishProfile.jpg|Screenshot of Azure Portal with App Service Deployment Center Manage Publish Profile open and red circle around 'Download publish profile' button.]]
+4. In the 'Manage Publish Profile' panel click on the `Download publish profile` button. This will download a `profile.yml` file. [[/images/Bot/BotAzureAppServiceDeploymentCenterManagePublishProfile.jpg|Screenshot of Azure Portal with App Service Deployment Center Manage Publish Profile open and red circle around 'Download publish profile' button.]]
 5. When the `profile.yml` file is downloaded you need to open it in an editor and copy its entire content.
 6. In your browser navigate to your fork of this repository on GitHub.
 7. Click on the `Settings` tab.
