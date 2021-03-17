@@ -14,7 +14,7 @@ on:
     paths:
       - 'shopping-list-bot/**'
 ```
-You can see that it will only run when you push changes on your `main` branch from your local git repository to your forked repository of this repository on GitHub. Because this is a mono-repository, meaning that there are different projects (i.e. one for the bot and one for the Azure Funtions) in this repository, the `paths` option in the `push` trigger is defined. As a result, only changes in the folder `shopping-list-bot` where the bot is located will trigger this action. If the bot does not change then we also do not need to redeploy it.
+You can see that it will only run when you push changes on your `main` branch from your local git repository to your forked repository of this repository on GitHub. Because this is a mono-repository, meaning that there are different projects (i.e. one for the bot and one for the Azure Funtions) in this repository, the `paths` option in the `push` trigger is defined. As a result, only changes in the folder `shopping-list-bot` where the bot is located will trigger this action. If the bot does not change then GitHub should not redeploy it.
 
 Next in the `main_shopping-list-bot-web-app.yml` file some environment variables for when running the action are defined.
 ```
@@ -36,7 +36,7 @@ GitHub needs to communicate with your Azure when running the pipeline. You need 
 1. Go to the [Azure portal](https://portal.azure.com/) and navigate to your `App Service` in the resource group you created for this workshop. [[/images/Bot/BotAzureAppServiceDeploy.jpg|Screenshot of Azure Portal with App Service resource for the bot open.]]
 2. With the App Service resource open you should click on the `Deployment Center` under `Deployment` in the left navigation list.
 3. In the deployment center, click on the `Manage publish profile` button in the top row. [[/images/Bot/BotAzureAppServiceDeploymentCenter.jpg|Screenshot of Azure Portal with App Service Deployment Center for bot open.]]
-4. In the 'Manage Publish Profile' panel click on the `Download publish profile` button. This will download a `profile.yml` file. [[/images/bot/BotAzureAppServiceDeploymentCenterManagePublishProfile.jpg|Screenshot of Azure Portal with App Service Deployment Center Manage Publish Profile open and red circle around 'Download publish profile' button.]]
+4. In the 'Manage Publish Profile' panel click on the `Download publish profile` button. This will download a `profile.yml` file. [[/images/Bot/BotAzureAppServiceDeploymentCenterManagePublishProfile.jpg|Screenshot of Azure Portal with App Service Deployment Center Manage Publish Profile open and red circle around 'Download publish profile' button.]]
 5. When the `profile.yml` file is downloaded you need to open it in an editor and copy its entire content.
 6. In your browser navigate to your fork of this repository on GitHub.
 7. Click on the `Settings` tab.
