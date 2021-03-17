@@ -70,4 +70,4 @@ Open the source code for this dialog. You can find it under `shopping-list-bot/s
 ***
 
 
-# NEXT: [Bot Dialog](Bot-Calling-Shopping-List-API)
+# NEXT: [Bot Calling Shopping List API](Bot-Calling-Shopping-List-API)
