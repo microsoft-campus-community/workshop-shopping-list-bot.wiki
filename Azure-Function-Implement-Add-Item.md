@@ -9,16 +9,16 @@ Azure Functions written in TypeScript need a JSON configuration file to specify 
       * The `bindings` array defines the trigger / input for your Function and the output the Azure Function runtime can expect from your function. Because you used the HTTP template the `AddItem` Function gets an HTTP request named `req` as input and it will return a HTTP response named `res` as output. 
       * You will need to customize the first element in the `bindings` array. Change
          ```
-{
-      "authLevel": "anonymous",
-      "type": "httpTrigger",
-      "direction": "in",
-      "name": "req",
-      "methods": [
-        "get",
-        "post"
-      ]
-    }
+         {
+            "authLevel": "anonymous",
+            "type": "httpTrigger",
+            "direction": "in",
+            "name": "req",
+            "methods": [
+                         "get",
+                         "post"
+            ]
+         }
          ```
          to
          ```
