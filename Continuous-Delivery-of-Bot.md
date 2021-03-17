@@ -14,7 +14,7 @@ on:
     paths:
       - 'shopping-list-bot/**'
 ```
-You can see that it will only run when you push changes on your `main` branch from your local git repository to your forked repository of this repository on GitHub. Because this is a mono-repository, meaning that there are different projects (i.e. one for the bot and one for the Azure Funtions) in this repository, the `paths` option in the `push` trigger is defined. As a result, only changes in the folder `shopping-list-bot` where the bot is located will trigger this action. If the bot does not change then we also do not need to redeploy it.
+You can see that it will only run when you push changes on your `main` branch from your local git repository to your forked repository of this repository on GitHub. Because this is a mono-repository, meaning that there are different projects (i.e. one for the bot and one for the Azure Funtions) in this repository, the `paths` option in the `push` trigger is defined. As a result, only changes in the folder `shopping-list-bot` where the bot is located will trigger this action. If the bot does not change then GitHub should not redeploy it.
 
 Next in the `main_shopping-list-bot-web-app.yml` file some environment variables for when running the action are defined.
 ```
