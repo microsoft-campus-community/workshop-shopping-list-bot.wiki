@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have all the Azure resources for the bot up and running. If you do not have the resources you should go to the [Deploy Bot page](deploy-bot) first. It also assumes that you have forked this repository and have the bot working locally. If you do not have a working bot, go back to [Test Bot locally](test-bot-locally)
+## Prerequisite: This page assumes that you have all the Azure resources for the bot up and running. If you do not have the resources, you should go to the [Deploy Bot page](deploy-bot) first. It also assumes that you have forked this repository and have the bot working locally. If you do not have a working bot, go back to [Test Bot locally](test-bot-locally)
 
 Continuous delivery boils down to defining a script to automate the steps of building the bot and publishing it to Azure.
 
