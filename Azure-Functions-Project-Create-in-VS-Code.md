@@ -11,7 +11,7 @@ Open the `functions` folder of the `workshop` branch in Visual Studio Code.
 
 Now you have a basic template to write the Function to add an item to a shopping list.
 
-# Overview what get's generated
+# Overview what gets generated
 Now that you have a new Azure Function from the HTTP template, let's look what got generated for you.
 1. Open the `functions/AddItemFunction` folder in your IDE.
 2. The first file is `function.json` which contains specific configuration for this single Function. For example, that this Function is a HTTP trigger. Azure Functions can be triggered by many other events, than just a simple HTTP request.
@@ -24,4 +24,4 @@ In the next part you will write the code for this Function.
 ***
 
 
-# NEXT: [Implement AddItem Azure Function](Azure-Function-Implement-Add-Item)
+# NEXT: [Implement AddItem Azure Function](Azure-Functions-Implement-Add-Item)
