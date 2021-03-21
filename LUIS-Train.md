@@ -11,6 +11,6 @@ Wait until you see the 'Train completed' notification. [[/images/LUIS/LUISaiTrai
 Good! Now LUIS is trained on recognizing our intents and entities. Even if we give it sentences that it does not know.
 
 If you do not believe that LUIS will recognize sentences it has never heard about convince yourself. Otherwise, you can directly move on to publishing LUIS, so it can be used.
-# CONVINCE YOURSELF: [Test LUIS](LUIS Test)
+# CONVINCE YOURSELF: [Test LUIS](LUIS-Test)
 
 # NEXT: [Publish LUIS](LUIS-Publish)
