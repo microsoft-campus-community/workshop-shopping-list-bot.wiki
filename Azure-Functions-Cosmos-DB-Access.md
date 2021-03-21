@@ -70,4 +70,4 @@ This class implements all the access methods to the Mongo DB. However, when crea
 ***
 
 
-# NEXT: [Azure Functions Cosmos DB configuration locally](Azure-Functions-Cosmos-DB-configuration-locally)
+# NEXT: [Azure Functions Cosmos DB configuration locally](Azure-Functions-Cosmos-DB-Configuration-locally)
