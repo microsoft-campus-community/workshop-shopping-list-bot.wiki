@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have the shopping list bot repository available on you local machine. If you do not have the bot ready to go [start here TODO link](deploy-bot). It also assumes that you have [NodeJS](https://nodejs.org/) and [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator#download) installed.
+## Prerequisite: This page assumes that you have the shopping list bot repository available on your local machine. If you do not have the bot ready to go [start here TODO link](bot-deployment). It also assumes that you have [NodeJS](https://nodejs.org/) and [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator#download) installed.
 
 With a bot project on your local machine, you can try it out locally with the Bot Framework Emulator. This can help you during development or testing before you are ready to deploy the bot.
 
