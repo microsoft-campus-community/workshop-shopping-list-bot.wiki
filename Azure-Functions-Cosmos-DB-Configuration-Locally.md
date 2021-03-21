@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have a Cosmos DB up and running in Azure. If you do not have one yet follow [the steps to create one](Create-Cosmos-DB-in-Azure) first.
+## Prerequisite: This page assumes that you have a Cosmos DB up and running in Azure. If you do not have one yet follow [the steps to create one](Create Cosmos DB in Azure) first.
 
 This page explains how to configure you Azure Function project so that when you run it locally it can access the Cosmos DB.
 
