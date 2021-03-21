@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have created an Azure Functions with the name `AddItem` in Visual Studio Code. If you do not have it please [create an Azure Functions in VS Code first](Create-an-Azure-Function-in-VS-Code).
+## Prerequisite: This page assumes that you have created an Azure Functions with the name `AddItem` in Visual Studio Code. If you do not have it please [create an Azure Functions in VS Code first](Azure-Functions-ProjectiCreate-in-VS-Code).
 
 When you write a shopping list you add items to it. Same goes for the shared digital shopping list. This page will guide you through how to implement the `AddItem` Azure Function which provides the functionality to add a single item to a given shopping list.
 
