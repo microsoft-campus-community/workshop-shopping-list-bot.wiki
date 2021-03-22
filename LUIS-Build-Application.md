@@ -20,7 +20,7 @@ This is the quickest way to create the LUIS application to use with the shopping
 3. Now you are ready to move on to the next part of the workshop. 
 
 
-# NEXT: [Train LUIS](LUIS-Train)
+## NEXT: [Train LUIS](LUIS-Train)
 
 
 ***
@@ -60,7 +60,7 @@ LUIS provides prebuilt intents and entities that can be used if they fit your do
      * [Create UnmarkItem intent](second--third-path-Creating-UnmarkItem-Intent) The prebuilt ToDo domain includes a mark item intent which you already added. The bot also provides the reverse functionality unmarking an item. So, you need to create one last intent before you can move on to the next part of this workshop.
 8. If you have all 4 bullet points listed above from the third path completed, you can move on to the next part of the workshop.
 
-# NEXT: [Train LUIS](LUIS-Train)
+## NEXT: [Train LUIS](LUIS-Train)
 
 
 ***
@@ -242,4 +242,4 @@ LUIS should recognize if a text is a command to mark an item in the list as NOT 
 |rice uncheck| rice|  | 
 |untick cucumber on my list|cucumber | |
 
-# NEXT: [Train LUIS](LUIS-Train)
+## NEXT: [Train LUIS](LUIS-Train)
