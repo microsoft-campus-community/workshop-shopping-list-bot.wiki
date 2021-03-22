@@ -3,9 +3,9 @@
 
 1. Open the [Azure Portal](https://portal.azure.com/)
 2. Click on '+ Create a resource' [[/images/AzureCreateResource.jpg|Screenshot of Azure Portal with a red circle around Button with label '+ Create a resource'.]]
-3. You want to create a LUIS resource. So, you should type 'Language Understanding' into the Azure Marketplace search box and click on it. [[/images/AzureMarketplaceSearchLanguageUnderstanding.jpg|Screenshot of Azure Marketplace with 'Language' entered in the search box and red arrow pointing to the 'Language Understanding' suggestion.]]
-4. After clicking on the 'Language Understanding' search suggestion you should see the marketplace page for Microsoft Language Understanding resource. Here we click on 'Create'. [[/images/AzureLanguageUnderstandingMarketplacePage.jpg|Screenshot of Azure Marketplace Page for 'Language Understanding'. Red circle around 'Create' button.]]
-5. Specify the Language Understanding Resource. [[/images/AzureLUISCreate.jpg|Screenshot of Language Understanding resource create page in Azure with all the information that are required filled out.]]
+3. You want to create a LUIS resource. So, you should type 'Language Understanding' into the Azure Marketplace search box and click on it. [[/images/LUIS/AzureMarketplaceSearchLanguageUnderstanding.jpg|Screenshot of Azure Marketplace with 'Language' entered in the search box and red arrow pointing to the 'Language Understanding' suggestion.]]
+4. After clicking on the 'Language Understanding' search suggestion you should see the marketplace page for Microsoft Language Understanding resource. Here we click on 'Create'. [[/images/LUIS/AzureLanguageUnderstandingMarketplacePage.jpg|Screenshot of Azure Marketplace Page for 'Language Understanding'. Red circle around 'Create' button.]]
+5. Specify the Language Understanding Resource. [[/images/LUIS/AzureLUISCreate.jpg|Screenshot of Language Understanding resource create page in Azure with all the information that are required filled out.]]
      1. Select your Azure Subscription.
      2. Select the resource group you created previously with the name 'shopping-list-bot-workshop-rg'. If you do not have a resource group yet, create a new one. In Azure resource groups are containers to group related resources. So, it is best to create one resource group for all resources used in this workshop. Then you can later manage or delete all resources at once.
      3. Give your LUIS application a name, for example 'shopping-list-bot-luis'. You might have to use a different name because this name needs to be globally unique. You could for example append your name.
@@ -18,4 +18,4 @@
 ***
 
 
-# NEXT: [Build LUIS application](LUIS-Build-Application)
+## NEXT: [Build LUIS application](LUIS-Build-Application)
