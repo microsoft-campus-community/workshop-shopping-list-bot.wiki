@@ -1,4 +1,4 @@
-## Prerequisite: This page assumes that you have finished implementing the [`AddItemDialog`](Bot-Dialogs) first.
+## Prerequisite: This page assumes that you have finished implementing the [`AddItemDialog`](Bot-Dialog) first.
 
 # Bot is calling an API to handle the persistence of the shopping list items
 Instead of the bot handling the chats' shopping lists' persistence, it uses a uniform API built on Azure Functions. This way, the bot is only concerned with the chat logic. The shopping list logic, for example, database technology, is decoupled from the bot.
