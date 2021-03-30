@@ -16,7 +16,7 @@ Like any other `WaterfallDialog`, the `MainDialog` consists of steps. The `intro
 If LUIS is not configured, the default dialog to start is the `AddItem` dialog. Otherwise, the bot will call the LUIS API to get the _intent_ and _entities_ for the message. Afterward, the top intent determines which dialog to start. For the following, assume that the top intent is the `AddItem` intent. Before starting the `AddItem` dialog, the LUIS result is parsed to directly get any input for the item from the chat participant's message. By implementing the `AddItem` dialog, you have seen, that this allows the bot to skip steps of the `AddItem` dialog when the item name or the unit are already known through the initial message. The `AddItem` dialog is pushed onto the stack with the item as input and started. This ends the `actStep`.
 
 ## `finalStep`
-The `finalStep` processes the result of any dialog started in the `actStep`. It passes the item retrieved due to the `actStep` to the `FunctionService` we implemented before. The `FunctionService` then calls the shopping list API, i.e., the Azure Functions, to persist the item and notifies the chat participants of its success or failure to persist the item. 
+The `finalStep` processes the result of any dialog started in the `actStep`. It passes the item retrieved from the result of the previous dialog to the `FunctionService` we implemented before. The `FunctionService` then calls the shopping list API, i.e., the Azure Functions, to persist the item and notifies the chat participants of its success or failure to persist the item. 
 
 
 ## NEXT:
