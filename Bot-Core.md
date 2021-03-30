@@ -19,4 +19,4 @@ If LUIS is not configured, the default dialog to start is the `AddItem` dialog. 
 The `finalStep` processes the result of any dialog started in the `actStep`. It passes the item retrieved from the result of the previous dialog to the `FunctionService` we implemented before. The `FunctionService` then calls the shopping list API, i.e., the Azure Functions, to persist the item and notifies the chat participants of its success or failure to persist the item. 
 
 
-## NEXT:
+## NEXT: [Learn about Adaptive Cards](Adaptive-Cards)
