@@ -8,4 +8,4 @@ Inside the bot, the `FunctionService` class implements HTTP calls to this unifor
 As long as the shopping list API surface does not change, the underlying technologies implementing the API can change without touching the bot's source code. For example, the shopping list could store the data in a PostgreSQL database instead of the CosmosDB.
 
 
-## NEXT: [Creating an Azure Function as Endpoint for the Shopping List API](Azure-Function-create-in-Azure)
+## NEXT: [How the bot comes together](Bot-Core).
