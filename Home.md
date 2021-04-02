@@ -8,7 +8,7 @@ In this workshop, you will learn the basics of chatbots built with the help of t
 
 The persistence of the shopping lists is performed by Azure Functions, storing the data in a CosmosDB. In doing so, the Azure Functions form a uniform interface that abstracts the actual data management. The choice of the actual database technology is thus abstracted from the chatbot's point of view.
 
-You should have basic knowledge of TypeScript. Additionally, you will need an Azure subscription. In case you are a student, you can sign up for [Azure4Students](https://azure.microsoft.com/en-us/free/students/) to get a subscription with 100 USD.
+You should have basic knowledge of TypeScript. Additionally, you will need an Azure subscription. In case you are a student, you can sign up for [Azure4Students](https://azure.microsoft.com/en-us/free/students/) to get a subscription with 100 USD. However, the subscription is only needed to have an account. All services used in this workshop can be deployed and tested using a free tier.
 
 The workshop consists of four building blocks that together form the intelligent shopping list bot: (1) LUIS, (2) CosmosDB, (3) Azure Functions, and (4) Bot. This wiki describes all four building blocks and is structured as follows:
 
@@ -43,5 +43,6 @@ The workshop consists of four building blocks that together form the intelligent
     * [Different channels to include your bot](Bot-Channels)
     * [Add your bot to Microsoft Teams](bot-channels-add-teams)
 
-Have fun conduction or participating in this workshop! 😊 You are welcome to provide any feedback for us.
+Please start with [creating a LUIS Language Understanding Service in Azure](LUIS-Create-in-Azure) to begin with the workshop.
+Have fun conduction or participating in this workshop! 😊 You are welcome to provide any feedback to us.
 
